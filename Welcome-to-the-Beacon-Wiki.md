@@ -1,4 +1,3 @@
-#Welcome to the beacon wiki!
 ### Getting started Guide
 To get your system ready cd into the src folder (where manage.py is located)
 ```python
