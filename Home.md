@@ -8,10 +8,10 @@ $ python manage.py runserver
 ```
 
 You can now access the page in your browser via localhost:8000/ with the following extentions
-- /    *API front end*
-- home/    *landing page*
-- accounts/register/    *registration page*
-- profile/   *individual page*
+- /    **API front end**
+- home/    **landing page**
+- accounts/register/    **registration page**
+- profile/   **user's profile page**
 
 ### Accessing db from the terminal
 We are using Sqlite for our local databases
