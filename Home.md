@@ -1,5 +1,31 @@
 #Welcome to the beacon wiki!
-## Getting started Guide
+### Getting started Guide
+To get your system ready cd into the src folder (where manage.py is located)
+```python
+$ python manage.py makemigrations signups
+$ python manage.py migrate
+$ python manage.py runserver
+```
+
+### Accessing db from the terminal
+We are using Sqlite for our local databases
+Again, in the src folder (where manage.py is located)
+```python
+$ python manage.py dbshell
+sqlite>
+```
+
+### Accessing db from the terminal
+We are using Sqlite for our local databases
+Again, in the src folder (where manage.py is located)
+```python
+$ python manage.py dbshell
+sqlite>
+```
+
+### Superuser/admin login
+- Username: dagan
+- password: pass123
 
 ### Creating a page/view for Beacon
 1. URL - Add the url of your page to skillshare/src/beacon_landing/urls.py
