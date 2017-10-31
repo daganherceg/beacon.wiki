@@ -7,6 +7,12 @@ $ python manage.py migrate
 $ python manage.py runserver
 ```
 
+You can now access the page in your browser via localhost:8000/ with the following extentions
+- /    *API front end*
+- home/    *landing page*
+- accounts/register/    *registration page*
+- profile/   *individual page*
+
 ### Accessing db from the terminal
 We are using Sqlite for our local databases
 Again, in the src folder (where manage.py is located)
